@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-06-01T08:59:00+03:00",
+    "symbol": "NGM6@RTSX",
+    "quantity": "148447",
+    "side": "SIDE_BUY"
+  },
+  {
+    "timestamp": "2026-06-01T08:59:00+03:00",
+    "symbol": "NGN26@XNYM",
+    "quantity": "148447",
+    "side": "SIDE_SELL"
+  },
+  {
+    "timestamp": "2026-06-01T13:24:00+03:00",
+    "symbol": "NGM6@RTSX",
+    "quantity": "148447",
+    "side": "SIDE_SELL"
+  },
+  {
+    "timestamp": "2026-06-01T13:24:00+03:00",
+    "symbol": "NGN26@XNYM",
+    "quantity": "148447",
+    "side": "SIDE_BUY"
+  }
+]

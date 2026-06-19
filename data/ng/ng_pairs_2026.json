@@ -1,0 +1,14 @@
+[
+  {"month": "2026-01", "rtsx": "NGF6@RTSX",  "xnym": "NGG26@XNYM", "start": "2025-12-01", "end": "2026-02-01"},
+  {"month": "2026-02", "rtsx": "NGG6@RTSX",  "xnym": "NGH26@XNYM", "start": "2026-01-01", "end": "2026-03-01"},
+  {"month": "2026-03", "rtsx": "NGH6@RTSX",  "xnym": "NGJ26@XNYM", "start": "2026-02-01", "end": "2026-04-01"},
+  {"month": "2026-04", "rtsx": "NGJ6@RTSX",  "xnym": "NGK26@XNYM", "start": "2026-03-01", "end": "2026-05-01"},
+  {"month": "2026-05", "rtsx": "NGK6@RTSX",  "xnym": "NGM26@XNYM", "start": "2026-04-01", "end": "2026-06-01"},
+  {"month": "2026-06", "rtsx": "NGM6@RTSX",  "xnym": "NGN26@XNYM", "start": "2026-05-01", "end": "2026-07-01"},
+  {"month": "2026-07", "rtsx": "NGN6@RTSX",  "xnym": "NGQ26@XNYM", "start": "2026-06-01", "end": "2026-08-01"},
+  {"month": "2026-08", "rtsx": "NGQ6@RTSX",  "xnym": "NGU26@XNYM", "start": "2026-07-01", "end": "2026-09-01"},
+  {"month": "2026-09", "rtsx": "NGU6@RTSX",  "xnym": "NGV26@XNYM", "start": "2026-08-01", "end": "2026-10-01"},
+  {"month": "2026-10", "rtsx": "NGV6@RTSX",  "xnym": "NGX26@XNYM", "start": "2026-09-01", "end": "2026-11-01"},
+  {"month": "2026-11", "rtsx": "NGX6@RTSX",  "xnym": "NGZ26@XNYM", "start": "2026-10-01", "end": "2026-12-01"},
+  {"month": "2026-12", "rtsx": "NGZ6@RTSX",  "xnym": "NGF27@XNYM", "start": "2026-11-01", "end": "2027-01-01"}
+]
